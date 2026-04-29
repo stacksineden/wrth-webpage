@@ -1,6 +1,13 @@
 import { Product } from "@/types/product";
 
 export const products: Product[] = [
+    {
+    id: "wrth-shirt",
+    name: "WRTH Jersey",
+    price: 90,
+    image: "/images/wrth-tshirt-mockup.png",
+    description: "Breathable athletic jersey."
+  },
   {
     id: "wrth-bag",
     name: "WRTH Cross Bag",
@@ -14,13 +21,6 @@ export const products: Product[] = [
     price: 250,
     image: "/images/wrth-pants-mockup.png",
     description: "Premium varsity jacket with leather sleeves."
-  },
-  {
-    id: "wrth-shirt",
-    name: "WRTH Jersey",
-    price: 90,
-    image: "/images/wrth-tshirt-mockup.png",
-    description: "Breathable athletic jersey."
   },
   {
     id: "wrth-pants",
